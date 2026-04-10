@@ -1,5 +1,5 @@
-# wine-clustering-analysis🍇
-Wine Clustering & Dimensionality Reduction 🍇
+
+# Wine Clustering & Dimensionality Reduction 🍇
 This project focuses on applying unsupervised learning techniques to uncover hidden patterns in a wine dataset without predefined labels. The workflow includes data preprocessing, clustering using multiple algorithms, and dimensionality reduction to visualize the structure of the data. The analysis emphasizes comparing different methods and interpreting their results to better understand natural groupings within the dataset.
 
 # 🛠️ Tools Used
